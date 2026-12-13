@@ -1,24 +1,13 @@
-# Mappa Concettuale: Persistenza dei Dati (Repository e ORM)
+# Mappa Concettuale: Persistenza JSON e Repository Pattern
 
 ```mermaid
 flowchart LR
-    subgraph S1 [1. Il Problema della Memoria]
-        direction TB
-        VOLATILE[Memoria RAM: Dati volatili] --> DISK[Memoria Disco: Persistenza permanente]
-        DISK --> JSON_SAVE[Primo Ponte: Serializzazione JSON]
-    end
-
-    subgraph S2 [2. Il Disallineamento]
-        direction TB
-        MISMATCH[Impedance Mismatch: Oggetti vs Tabelle] --> REPO[Repository Pattern: Il Ponte Traduttore]
-        REPO --> SQLITE[Interazione con Database SQLite]
-    end
-
-    subgraph S3 [3. L'Automazione ORM]
-        direction TB
-        ORM_DEF[ORM: Object-Relational Mapping] --> AUTO[Mappatura automatica Classe-Tabella]
-        AUTO --> PYTEST_PERS[Pytest: Collaudo Ciclo di Salvataggio]
-    end
-
-    S1 --> S2 --> S3
+    RAM[Dataclass in RAM] -->|asdict| JSON[Serializzazione JSON su disco]
+    JSON -->|json.load + ricostruzione| RAM
+    APP[Logica del gioco] --> REPO[Repository: il 'magazziniere' dei dati]
+    REPO -->|oggi in 4ª| FILE[(File JSON)]
+    REPO -.->|in 5ª con SQL| DB[(Database SQLite / PostgreSQL)]
+    TEST[Pytest con tmp_path] --> REPO
 ```
+
+Le classi di dominio (`@dataclass`) descrivono **che cosa fanno** gli oggetti del programma; il **Repository** si occupa di **come e dove** vengono salvati e riletti. Oggi usiamo file JSON; in 5ª, imparato l'SQL, cambieremo solo l'interno del Repository mantenendo intatta l'architettura.
