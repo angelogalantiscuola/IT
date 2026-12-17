@@ -2,14 +2,15 @@ import random
 import time
 
 
-def dice_challenge():
-    player_score = 0
-    computer_score = 0
+def dice_challenge() -> int:
+    """Gioca una sfida di tre tiri e restituisce i punti guadagnati o persi."""
+    player_score: int = 0
+    computer_score: int = 0
 
     for round_number in range(1, 4):
         print(f"Turno {round_number}")
-        player_roll = random.randint(1, 6)
-        computer_roll = random.randint(1, 6)
+        player_roll: int = random.randint(1, 6)
+        computer_roll: int = random.randint(1, 6)
         print(f"Tu: {player_roll} - Computer: {computer_roll}")
 
         if player_roll > computer_roll:

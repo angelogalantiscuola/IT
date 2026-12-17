@@ -1,14 +1,14 @@
 import pyjokes
-
-from quiz import run_quiz
 from game import dice_challenge
-from utils import clear_screen, safe_int_input, print_section, print_progress
+from quiz import run_quiz
+from utils import clear_screen, print_progress, print_section, safe_int_input
 
 
-def main():
-    total_points = 0
-    quiz_rounds = 0
-    game_rounds = 0
+def main() -> None:
+    """Mostra il menu principale e gestisce le azioni selezionate dall'utente."""
+    total_points: int = 0
+    quiz_rounds: int = 0
+    game_rounds: int = 0
 
     while True:
         clear_screen()
@@ -18,7 +18,7 @@ def main():
         print("3) Raccontami una barzelletta")
         print("4) Statistiche")
         print("0) Esci")
-        choice = safe_int_input("Scegli un'opzione: ", 0, 4)
+        choice: int = safe_int_input("Scegli un'opzione: ", 0, 4)
 
         if choice == 1:
             print_section("Quiz")
@@ -30,7 +30,7 @@ def main():
 
         elif choice == 2:
             print_section("Sfida dei dadi")
-            result = dice_challenge()
+            result: int = dice_challenge()
             game_rounds += 1
             if result > 0:
                 print(f"Hai vinto! Hai guadagnato {result} punti.")
@@ -43,7 +43,7 @@ def main():
 
         elif choice == 3:
             print_section("Barzelletta")
-            joke = pyjokes.get_joke(language='en', category='all')
+            joke: str = pyjokes.get_joke(language="en", category="all")
             print(joke)
             input("Premi Invio per tornare al menu...")
 
@@ -60,5 +60,5 @@ def main():
             break
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
