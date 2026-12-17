@@ -90,3 +90,11 @@ def mostra_menu_principale() -> None:
     print("2. Aggiungi voto")
     print("3. Esci")
 ```
+
+---
+
+## 5. Scope (Locale vs Globale), `Tipo | None` e `pass`
+
+* **Scope (visibilità delle variabili):** le variabili create *dentro* una funzione sono **locali** (esistono solo durante quella chiamata e non sono visibili fuori). Per comunicare dati in ingresso e in uscita si usano sempre **parametri** e **`return`**, evitando di modificare variabili **globali** (create fuori dalle funzioni).
+* **Valori opzionali in ritorno (`Tipo | None`):** da **Python 3.10+** si usa `-> dict | None` (o `-> int | None`) per indicare che una funzione può restituire un risultato oppure `None` (ad esempio quando una ricerca non trova nulla).
+* **Segnaposto `pass`:** indica un blocco vuoto valido sintatticamente, utile quando si progetta lo scheletro di una funzione prima di scriverne il corpo.

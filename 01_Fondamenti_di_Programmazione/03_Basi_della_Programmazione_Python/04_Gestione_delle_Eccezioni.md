@@ -46,6 +46,8 @@ except ZeroDivisionError:
     print("Errore: è impossibile dividere per zero.")
 ```
 
+> **Leggere il dettaglio dell'errore (`as e`):** scrivendo `except ValueError as e:` salviamo l'oggetto errore nella variabile `e` per poter stampare o registrare il messaggio tecnico (es. `print(f"Dettaglio: {e}")`).
+
 ## 4. Il Blocco `finally`
 
 Il blocco **`finally`** contiene codice che viene eseguito **sempre**, indipendentemente dal fatto che si sia verificata un'eccezione o meno. È fondamentale per le operazioni di "pulizia", come chiudere una connessione o un file.

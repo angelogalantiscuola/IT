@@ -8,10 +8,10 @@ flowchart LR
         LST --> MUT[Mutabilità & Copie sicure]
     end
 
-    subgraph S2 [2. Contratti e Scomposizione]
+    subgraph S2 [2. Contratti, Errori e Scomposizione]
         direction TB
-        SIGN[Firme, Type Hints & Docstring] --> TOPDOWN[Scomposizione a 3 Strati]
-        TOPDOWN --> EXC[Gestione Errori: try/except]
+        SIGN[Firme, Type Hints & Scope] --> EXC[Gestione Errori: try/except]
+        EXC --> TOPDOWN[Scomposizione a 3 Strati]
     end
 
     subgraph S3 [3. Persistenza]

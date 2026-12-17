@@ -26,9 +26,8 @@ Oggi un **linter** analizza il codice senza eseguirlo e segnala problemi come va
 ### Esempio pratico in Python
 
 ```python
-def saluta(nome):
-    messaggio = f"Ciao, {nome}!"
-    print(messagio)  # nome scritto in modo diverso
+messaggio = "Ciao, mondo!"
+print(messagio)  # nome scritto in modo diverso
 ```
 
 Ruff segnala il nome non definito:

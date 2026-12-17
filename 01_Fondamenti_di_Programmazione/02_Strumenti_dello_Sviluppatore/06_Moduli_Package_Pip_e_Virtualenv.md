@@ -6,20 +6,21 @@ Quando un progetto cresce, non possiamo tenere tutto in un unico file. Dobbiamo 
 
 ## 1. Moduli Locali: Dividere il Codice in File (`.py`)
 
-Un **modulo** è semplicemente un file Python contenente funzioni e variabili che possono essere importate in altri file.
+Un **modulo** è semplicemente un file Python contenente variabili, costanti o blocchi di codice riutilizzabili che possono essere importati in altri file.
 
-* **File `geometria.py`:**
+* **File `costanti.py`:**
   ```python
-  def calcola_area_cerchio(raggio: float) -> float:
-      return 3.14159 * (raggio**2)
+  PI = 3.14159
+  VALUTA = "EUR"
   ```
 
 * **File `main.py` (nella stessa cartella):**
   ```python
-  import geometria
+  import costanti
 
-  area = geometria.calcola_area_cerchio(5.0)
-  print(f"Area: {area}")
+  raggio = 5.0
+  area = costanti.PI * (raggio**2)
+  print(f"Area: {area} (valuta di riferimento: {costanti.VALUTA})")
   ```
 
 ---
@@ -34,12 +35,12 @@ mio_progetto/
 └── calcoli/               <-- Package
     ├── __init__.py
     ├── finanza.py         <-- Modulo
-    └── statistica.py      <-- Modulo
+    └── geometria.py       <-- Modulo
 ```
 
 Importazione nel `main.py`:
 ```python
-from calcoli.statistica import calcola_media
+from calcoli.finanza import TASSA_BASE
 ```
 
 ---
@@ -83,9 +84,17 @@ python -m venv .venv
   ```bash
   source .venv/bin/activate
   ```
-* **Su Windows (Git Bash o Command Prompt):**
+* **Su Windows (Git Bash):**
   ```bash
   source .venv/Scripts/activate
+  ```
+* **Su Windows (Command Prompt):**
+  ```cmd
+  .venv\Scripts\activate.bat
+  ```
+* **Su Windows (PowerShell):**
+  ```powershell
+  .venv\Scripts\Activate.ps1
   ```
 
 *(Quando l'ambiente è attivo, vedrai la scritta `(.venv)` all'inizio della riga di comando).*

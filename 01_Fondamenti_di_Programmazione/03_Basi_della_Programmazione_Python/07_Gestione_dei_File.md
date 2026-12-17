@@ -127,3 +127,5 @@ try:
 except FileNotFoundError as e:
     print(f"Errore di lettura CSV: {e}")
 ```
+
+> **Alternativa con intestazioni (`csv.DictReader`):** usando `csv.DictReader(f)` al posto di `csv.reader(f)`, ogni riga viene letta direttamente come **dizionario** usando i nomi della prima riga (intestazione) come chiavi (es. `riga["Studente"]`).

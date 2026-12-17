@@ -276,6 +276,12 @@ PIN corretto, benvenuto!
 
 > **Attenzione:** dentro un `while` qualcosa deve cambiare, altrimenti la condizione potrebbe restare sempre vera e il ciclo non terminerebbe mai.
 
+### d) Operatori Utili, `break`/`continue`, `enumerate()` e Tuple
+* **Operatori composti e divisioni:** `totale += 1` equivale a `totale = totale + 1`; `//` esegue la divisione intera (`7 // 2 == 3`); `%` calcola il resto (`7 % 2 == 1`).
+* **Controllo dei cicli:** `break` esce subito dal ciclo; `continue` salta direttamente al giro successivo.
+* **Indice + valore nel `for`:** `for i, nome in enumerate(studenti):` fornisce insieme la posizione `i` (da `0`) e l'elemento `nome`.
+* **Tuple (collezioni non modificabili):** si scrivono con le parentesi tonde `coordinate = (10, 20)`. Funzionano come le liste ma non si possono modificare; supportano l'**unpacking**: `x, y = coordinate` assegna `10` a `x` e `20` a `y`.
+
 ---
 
 ## 7. Dove Cercare Nuovi Comandi: W3Schools

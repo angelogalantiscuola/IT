@@ -7,13 +7,13 @@ Questo repository contiene materiali didattici per un corso introduttivo su Info
 Il corso è diviso nei seguenti moduli:
 
 - **00_Introduzione_al_Corso**: Introduzione al corso, strumenti e panoramica dei linguaggi di programmazione.
-- **01_Fondamenti_di_Programmazione**: Basi della programmazione Python, inclusi variabili, funzioni, gestione dei file e testing.
-- **02_Programmazione_a_Oggetti**: Programmazione orientata agli oggetti con Python, diagrammi UML e design delle classi.
-- **03_Sviluppo_Web_e_Database**: Sviluppo web con Flask, database (SQL, ORM), API e deployment.
-- **examples**: Applicazioni di esempio Flask che dimostrano i concetti dei moduli.
+- **01_Fondamenti_di_Programmazione**: Basi della programmazione Python, strumenti dello sviluppatore, funzioni, gestione dei file, testing e manipolazione dati.
+- **02_Architettura_e_Modellazione_Software**: Programmazione orientata agli oggetti con Python, diagrammi UML, design delle classi e persistenza dati.
+- **03_Sviluppo_Web_e_Database**: Sviluppo web con Flask, database (SQL, ORM), API, autenticazione e deployment.
+- **Progetti**: Tracce di progetto e applicazioni demo di riferimento per gli studenti.
 - **temp**: File temporanei e note.
 
-Ogni modulo include piani di lezione, contenuti teorici, esercizi pratici e mappe mentali per una migliore comprensione.
+Ogni modulo include piani di lavoro, contenuti teorici, mappe concettuali e laboratori o progetti di sintesi.
 
 ## Come Iniziare
 
@@ -23,11 +23,11 @@ Ogni modulo include piani di lezione, contenuti teorici, esercizi pratici e mapp
    cd IT
    ```
 
-2. Assicurati di avere Python 3.x installato. Crea un ambiente virtuale per qualsiasi esercizio di codifica:
+2. Assicurati di avere **Python 3.10+** installato. Crea un ambiente virtuale per qualsiasi esercizio di codifica:
    ```bash
-   python -m venv venv
-   source venv/bin/activate  # Su Windows: venv\Scripts\activate
-   pip install -r requirements.txt  # Se presente nelle sottodirectory
+   python -m venv .venv
+   source .venv/bin/activate  # Su Windows (cmd): .venv\Scripts\activate.bat | Git Bash: source .venv/Scripts/activate
+   pip install -r requirements.txt  # Se presente nella root o nelle sottodirectory
    ```
 
 3. Apri il progetto in Visual Studio Code ed esplora i file Markdown per lezioni ed esercizi.
@@ -35,6 +35,6 @@ Ogni modulo include piani di lezione, contenuti teorici, esercizi pratici e mapp
 ## Prerequisiti
 
 - Alfabetizzazione informatica di base.
-- Python 3.x per i moduli di programmazione.
+- **Python 3.10+** per i moduli di programmazione.
 - Git per il controllo di versione.
 - Visual Studio Code come IDE raccomandato.

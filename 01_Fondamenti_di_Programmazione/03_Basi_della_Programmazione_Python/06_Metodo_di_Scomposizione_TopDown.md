@@ -45,7 +45,10 @@ La tecnica professionale per affrontare qualsiasi problema si chiama **Scomposiz
 ```python
 def calcola_costo_base(ore: float, tipo_veicolo: str) -> float:
     """Calcola il costo orario base."""
-    tariffa_oraria = 2.50 if tipo_veicolo.lower() == "auto" else 1.50
+    if tipo_veicolo.lower() == "auto":
+        tariffa_oraria = 2.50
+    else:
+        tariffa_oraria = 1.50
     return ore * tariffa_oraria
 
 
@@ -105,6 +108,8 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 ```
+
+> **Perché `if __name__ == "__main__":`?** Esegue `main()` solo quando il file viene avviato direttamente (`python programma.py`), evitando che parta da solo se il file viene importato da un altro modulo o da `pytest`.
 
 ---
 

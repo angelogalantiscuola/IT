@@ -3,27 +3,27 @@
 ## 1. Obiettivi di Apprendimento
 
 ### Prerequisiti
-- Modulo 01 (variabili, if, for su liste, while) e Modulo 02 (Git, VS Code, Ruff, `venv` e `pip`).
+- Modulo 01 (variabili, if, for su liste, while) e Modulo 02 (Bash, Git, VS Code, Ruff, `venv` e `pip`).
 
 ### Competenze in Uscita
 Al termine di questo modulo, lo studente sarà in grado di:
 - Modellare entità complesse tramite **dizionari** e dataset tabellari tramite **liste di dizionari**.
 - Progettare funzioni come **contratti software** (Type Hints, docstring, parametri, valori di ritorno puri).
-- Applicare la **scomposizione Top-Down a 3 strati** (separare I/O utente, logica di calcolo pura e orchestrazione nel `main`).
-- Comprendere la **mutabilità** in memoria ed evitare modifiche accidentali ai dati di partenza (*side-effects*).
 - Gestire errori e imprevisti in modo controllato tramite blocchi `try...except...finally`.
+- Comprendere la **mutabilità** in memoria ed evitare modifiche accidentali ai dati di partenza (*side-effects*).
+- Applicare la **scomposizione Top-Down a 3 strati** (separare I/O utente, logica di calcolo pura e orchestrazione nel `main`).
 - Salvare e leggere dati strutturati su file **JSON** e **CSV**.
 
 ---
 
 ## 2. Contenuti Teorici e Metodologici
 
-- **Lezione 01:** `01_Mappa_Concettuale_Modulo_03.md`
+- **Lezione 01:** `01_Mappa_Concettuale_Basi_Python.md`
 - **Lezione 02:** `02_Dizionari_e_Dati_Strutturati.md` (Dizionari, Liste di Dizionari, Type Hinting).
-- **Lezione 03:** `03_Funzioni_e_Contratti_Software.md` (Firme, Docstring, Return vs Print, Top-Down).
-- **Lezione 04:** `04_Metodo_di_Scomposizione_TopDown.md` (Metodologia a 3 strati: I/O, Cervello, Main).
+- **Lezione 03:** `03_Funzioni_e_Contratti_Software.md` (Firme, Docstring, Return vs Print, Scope, `Tipo | None`).
+- **Lezione 04:** `04_Gestione_delle_Eccezioni.md` (Try / Except / Finally).
 - **Lezione 05:** `05_Mutabilita_e_Dati_Protetti.md` (Modifiche in-place, copie, rispetto dei dati originali).
-- **Lezione 06:** `06_Gestione_delle_Eccezioni.md` (Try / Except / Finally).
+- **Lezione 06:** `06_Metodo_di_Scomposizione_TopDown.md` (Metodologia a 3 strati: I/O, Cervello, Main).
 - **Lezione 07:** `07_Gestione_dei_File.md` (Persistenza su JSON e CSV).
 
 ---

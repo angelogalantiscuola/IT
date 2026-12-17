@@ -17,7 +17,7 @@ Al termine di questo modulo, lo studente sarà in grado di:
 - Implementare i **Pattern Avanzati con i Dizionari**:
   - **Conteggio delle frequenze:** Calcolare statistiche sulle occorrenze di categorie.
   - **Raggruppamento (Grouping):** Organizzare record sparsi in categorie tematiche.
-  - **Indicizzazione rapida:** Creare dizionari indice per ricerche immediate $O(1)$ tramite ID.
+  - **Indicizzazione rapida:** Creare dizionari indice per ricerche immediate per ID senza scorrere la lista.
 - Realizzare una **Pipeline completa su Dati Reali**: lettura da file CSV/JSON $\to$ pulizia e validazione $\to$ elaborazione modulare $\to$ report finale formattato.
 
 ---
