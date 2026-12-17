@@ -1,4 +1,4 @@
-# Mappa Concettuale: Dati, Funzioni, Contratti e Modularità
+# Mappa Concettuale: Dati, Funzioni, Contratti e File
 
 ```mermaid
 flowchart LR
@@ -14,10 +14,9 @@ flowchart LR
         TOPDOWN --> EXC[Gestione Errori: try/except]
     end
 
-    subgraph S3 [3. File ed Ecosistema]
+    subgraph S3 [3. Persistenza]
         direction TB
-        FILES[Persistenza su JSON & CSV] --> PKG[Moduli e Package __init__.py]
-        PKG --> VENV[Pacchetti: Pip & Ambiente venv]
+        FILES[Persistenza su JSON & CSV]
     end
 
     S1 --> S2 --> S3

@@ -19,5 +19,10 @@ flowchart LR
         SPEC --> DETECT[Detective: Code Review attiva]
     end
 
-    S1 --> S2 --> S3
+    subgraph S4 [4. Ecosistema Python]
+        direction TB
+        PKG[Moduli e Package __init__.py] --> VENV[Pacchetti: Pip & Ambiente venv]
+    end
+
+    S1 --> S2 --> S3 --> S4
 ```
